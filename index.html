@@ -9,7 +9,7 @@ Select TWO Additional Features to Add
 [ yes] Feature 2 - Flip Card
 [ no ] Feature 3 - Animation
 [ no ] Feature 4 - Linear Gradient
-[ no ] Feature 5 - Use <details> and <summary>
+[ yes] Feature 5 - Use <details> and <summary>
 -->
 
 
@@ -26,35 +26,93 @@ Select TWO Additional Features to Add
     body{
         background-image:url(https://images.wallpapersden.com/image/download/stardew-valley_64265_1920x1080.jpg) ;
 font-family: "Emilys Candy", serif;
+font-size: larger;
 color:rgb(243, 49, 81);
     }
    h1{
     background-color: rgb(190, 29, 108);
+    width: fit-content;
+    height: 100px;
+   }
+   div{
+    width: 70%;
    }
    .three{
     background-color: rgb(93, 32, 133);
    }
    .two{
-    background-color: rgb(65, 62, 98);
+    background-color: rgb(65, 32, 157);
    }
    .one{
-    background-color: rgb(147, 23, 60);
+    background-color: rgb(27, 9, 77);
    }
+   .flip-card {
+  background-color: transparent;
+  width: 80px;
+  height: 80px;
+  border: 5px solid #41209D;
+}
+
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+/* Position the front and back side */
+.flip-card-front, .flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden; /* Safari */
+  backface-visibility: hidden;
+}
+
+.flip-card-front {
+  background-color: #41209D;
+  color: black;
+}
+
+
+.flip-card-back {
+  background-color: dodgerblue;
+  color: white;
+  transform: rotateY(180deg);
+}
   </style>
     </head>
     <body>
 <h1>  My Top Three Best Stardew Valley Characters portrait mods</h1>
 
 
-<div class="one">Alex<br>
-<img src="https://img1.picmix.com/output/stamp/normal/7/1/7/9/2229717_2ea3c.png" width="80"></div><br>
+<div class="one">Sebastian<br>
+<div class="flip-card">
+  <div class="flip-card-inner">
+    <div class="flip-card-front">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQA0Aclszz6fj1v94VUmSy_2p3W5eTMPRV7KG9HkwksiV6624MCw1l2XUA&s=10" alt="Avatar" style="width:80px;height:80px;"></div>
+ 
+  <div class="flip-card-back">
+    <img src="https://staticdelivery.nexusmods.com/mods/1303/images/24884/24884-1717842189-1213699957.png" style="width:80px;height:80px;">
+  </div>
+</div>
+</div>
+<p>Sebastian is an amazing Character to mod because since he's so popular he has many to choose from! </p></div><br>
 
 <div class="two">Sam<br>
-<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipfpCWdGMV0uR9IKX6qYnJVn9xIDHY2Pa_RWIcqBRzdi5U3bWgdv-6rkAR0mwfZLvWNS3LJqOt7Yz7BzFQrhxbATyz9Z8ypQpfmD_4sHMyl8ezZ_1J19KOsbq_xICssPTU5yYsXGtZD6I/s200/183.png" width="80">
-</div><br>
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipfpCWdGMV0uR9IKX6qYnJVn9xIDHY2Pa_RWIcqBRzdi5U3bWgdv-6rkAR0mwfZLvWNS3LJqOt7Yz7BzFQrhxbATyz9Z8ypQpfmD_4sHMyl8ezZ_1J19KOsbq_xICssPTU5yYsXGtZD6I/s200/183.png" alt="Avatar" style="width:80px;height:80px;">
+<p></p></div><br>
 
 <div class="three">The Wizard!!<br>
-<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwPezLAzM8xFVIhk_1rlVn1D09qaCAHk8U2KRrgkHzNAM9IzHvNSyttpaP0fuNNr8JPPDy86l5bcFaRba3jzpkHOAqeq2uAjLPj1jSglh1-4mMy1Ju2VjAJiCvFISkDjSqcE_ZWN9sonA/s200/188.png" width="80"></div>
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwPezLAzM8xFVIhk_1rlVn1D09qaCAHk8U2KRrgkHzNAM9IzHvNSyttpaP0fuNNr8JPPDy86l5bcFaRba3jzpkHOAqeq2uAjLPj1jSglh1-4mMy1Ju2VjAJiCvFISkDjSqcE_ZWN9sonA/s200/188.png" width="80">
+<p></p></div>
 
     </body>
 </html>
